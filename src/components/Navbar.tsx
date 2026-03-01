@@ -1,37 +1,27 @@
 const navColumns = [
   ['Reels', 'Services'],
-  ['Projects', 'Pipeline'],
-  ['Careers', 'Get In Touch'],
+  ['Projects', 'Studio'],
+  ['Careers', 'Contact'],
 ] as const
 
-function TicketCartIcon() {
+function ReelIcon() {
   return (
     <svg
       width="27"
-      height="30"
-      viewBox="0 0 27 30"
+      height="27"
+      viewBox="0 0 27 27"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >
-      {/* Coupon/ticket shape: rounded corners, concave notches on left & right sides */}
-      <path
-        d="
-          M4 0
-          Q0 0 0 4
-          L0 11
-          Q4 13.5 0 16
-          L0 26
-          Q0 30 4 30
-          L23 30
-          Q27 30 27 26
-          L27 16
-          Q23 13.5 27 11
-          L27 4
-          Q27 0 23 0
-          Z
-        "
-        fill="white"
-      />
+      {/* Outer circle */}
+      <circle cx="13.5" cy="13.5" r="13" stroke="white" strokeWidth="1.5" />
+      {/* Center hub */}
+      <circle cx="13.5" cy="13.5" r="2.5" fill="white" />
+      {/* Film spokes */}
+      <circle cx="13.5" cy="5" r="2.5" fill="white" />
+      <circle cx="13.5" cy="22" r="2.5" fill="white" />
+      <circle cx="5" cy="13.5" r="2.5" fill="white" />
+      <circle cx="22" cy="13.5" r="2.5" fill="white" />
     </svg>
   )
 }
@@ -46,7 +36,7 @@ export default function Navbar() {
       <div className="flex-shrink-0">
         <img
           src="/logo.svg"
-          alt="Framelix 3D"
+          alt="AXIOM"
           className="brightness-0 invert"
           style={{ height: 36 }}
         />
@@ -69,15 +59,9 @@ export default function Navbar() {
         ))}
       </div>
 
-      {/* Cart icon with count */}
-      <div className="flex-shrink-0 relative flex items-center justify-center">
-        <TicketCartIcon />
-        <span
-          className="absolute inset-0 flex items-center justify-center text-black font-semibold select-none"
-          style={{ fontSize: 11 }}
-        >
-          0
-        </span>
+      {/* Reel icon */}
+      <div className="flex-shrink-0 flex items-center justify-center">
+        <ReelIcon />
       </div>
     </nav>
   )
