@@ -1,6 +1,6 @@
-const ITEM_TEXT = 'New! 3D'
-const ITEM_TEXT_SUP = 'OS'
-const ITEM_TEXT_REST = ' V1.2.1 out now!'
+const ITEM_TEXT = 'New! AXIOM'
+const ITEM_TEXT_SUP = '3D'
+const ITEM_TEXT_REST = ' V2.0 — Now Available!'
 
 // 6 items duplicated → 12 total for seamless loop
 const ITEM_COUNT = 6
@@ -23,7 +23,7 @@ export default function MarqueeBanner() {
   return (
     <div
       className="w-full overflow-hidden"
-      style={{ backgroundColor: '#A6A4FF', paddingTop: 14, paddingBottom: 14 }}
+      style={{ backgroundColor: '#F5C842', paddingTop: 14, paddingBottom: 14 }}
     >
       {/* animate-marquee: translateX(0) → translateX(-50%) over 20s linear infinite */}
       <div className="flex whitespace-nowrap animate-marquee" style={{ willChange: 'transform' }}>
