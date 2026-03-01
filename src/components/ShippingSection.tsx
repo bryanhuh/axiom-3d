@@ -15,13 +15,13 @@ export default function ShippingSection() {
       {/* Top: Brand + heading */}
       <div className="flex flex-col items-center text-center relative z-10" style={{ paddingTop: 64 }}>
         <p className="font-medium" style={{ fontSize: 20 }}>
-          Framelix<sup style={{ fontSize: '0.55em', verticalAlign: 'super' }}>3D</sup>
+          AXIOM<sup style={{ fontSize: '0.55em', verticalAlign: 'super' }}>3D</sup>
         </p>
         <h2
           className="font-medium leading-tight"
           style={{ fontSize: 'clamp(2rem, 4.5vw, 52px)' }}
         >
-          Shipping Now
+          Rendering Now
         </h2>
       </div>
 
@@ -56,9 +56,9 @@ export default function ShippingSection() {
             paddingBottom: 12,
           }}
         >
-          Buy Now
+          Order Render
         </button>
-        <p style={{ fontSize: 20, fontWeight: 450 }}>Explore now</p>
+        <p style={{ fontSize: 20, fontWeight: 450 }}>Explore the studio</p>
       </div>
     </section>
   )
