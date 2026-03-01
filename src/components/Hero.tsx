@@ -25,13 +25,13 @@ export default function Hero() {
         transition={{ duration: 0.8, ease: 'easeOut' }}
       >
         <p className="text-white font-medium" style={{ fontSize: 26 }}>
-          Framelix<sup style={{ fontSize: '0.55em', verticalAlign: 'super' }}>3D</sup>
+          AXIOM<sup style={{ fontSize: '0.55em', verticalAlign: 'super' }}>3D</sup>
         </p>
         <h1
           className="text-white font-medium leading-tight"
           style={{ fontSize: 'clamp(2rem, 5.5vw, 68px)' }}
         >
-          Cinematic Motion Studios
+          Motion Forge
         </h1>
       </motion.div>
 
@@ -49,7 +49,7 @@ export default function Hero() {
         >
           Explore Reel
         </button>
-        <p className="text-white/50 text-sm font-medium">Ready in 24-48 hours</p>
+        <p className="text-white/50 text-sm font-medium">Delivered in 24–48 hours.</p>
       </motion.div>
     </section>
   )
