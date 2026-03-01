@@ -1,19 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 36" fill="none">
-  <!-- F lettermark -->
-  <rect x="0" y="0" width="5" height="36" rx="1.5" fill="black"/>
-  <rect x="0" y="0" width="26" height="5" rx="1.5" fill="black"/>
-  <rect x="0" y="14.5" width="19" height="4" rx="1.5" fill="black"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 36" fill="none">
+  <!-- A lettermark -->
+  <!-- Left leg -->
+  <rect x="0" y="0" width="5" height="36" rx="1.5" transform="rotate(0 0 0)" fill="black"/>
+  <!-- Right leg -->
+  <rect x="19" y="0" width="5" height="36" rx="1.5" fill="black"/>
+  <!-- Crossbar -->
+  <rect x="0" y="14.5" width="24" height="4" rx="1.5" fill="black"/>
+  <!-- Top peak connector -->
+  <rect x="9.5" y="0" width="5" height="10" rx="1.5" fill="black"/>
   <!-- Dot separator -->
-  <circle cx="37" cy="18" r="2.5" fill="black"/>
-  <!-- FRAMELIX wordmark -->
-  <rect x="46" y="7" width="118" height="22" rx="2" fill="black" opacity="0"/>
+  <circle cx="35" cy="18" r="2.5" fill="black"/>
+  <!-- AXIOM wordmark -->
   <text
-    x="46"
+    x="44"
     y="27"
     font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
     font-size="20"
     font-weight="600"
     letter-spacing="3"
     fill="black"
-  >FRAMELIX</text>
+  >AXIOM</text>
 </svg>
